@@ -2,7 +2,7 @@
 
 A macOS menu-bar app that maps DualSense controller buttons, triggers, and sticks to keyboard shortcuts, mouse actions, Mission Control, and Voice Control. Bindings are configurable per foreground app and can be organized into layers activated by holding a controller button.
 
-The app is implemented in Swift with AppKit, IOKit, CoreGraphics, and YAML configuration. It requires macOS and the native Apple development toolchain; this repository does not currently define a CI workflow for native build verification.
+The app is implemented in Swift with AppKit, IOKit, CoreGraphics, and YAML configuration. It requires macOS and the native Apple development toolchain; the `ci` workflow builds the package in debug and release on a macOS runner for every push to `main` and every pull request.
 
 ## Install and run
 
