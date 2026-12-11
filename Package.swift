@@ -15,5 +15,10 @@ let package = Package(
             exclude: ["BINDINGS.md", "README.md", "bindings.yaml", "mise.toml", "ps5-remote", "Info.plist", "AppIcon.png"],
             sources: ["main.swift", "Controller.swift", "Actions.swift", "Mapping.swift", "Config.swift", "App.swift"]
         ),
+        .testTarget(
+            name: "ps5-remoteTests",
+            dependencies: ["ps5-remote"],
+            path: "Tests/ps5-remoteTests"
+        ),
     ]
 )
