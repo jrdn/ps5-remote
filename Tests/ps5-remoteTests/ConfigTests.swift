@@ -67,7 +67,9 @@ final class ConfigTests: XCTestCase {
         // Rule order decides which one matches first, so it must survive parsing.
         XCTAssertEqual(rules[0].apps, ["lightroom"])
         XCTAssertEqual(rules[3].apps, ["firefox", "chrome", "safari"], "app: browser should expand to the group")
-        XCTAssertNil(rules[3].release)
+        // key: taps once, so it has no release action; hold: presses down and releases up.
+        XCTAssertNil(rules[0].release, "key: rules have no release action")
+        XCTAssertNotNil(rules[3].release, "hold: rules release the key on button up")
     }
 
     func testCheckedInPushToTalkRuleHasPressAndRelease() throws {
